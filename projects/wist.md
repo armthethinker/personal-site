@@ -10,51 +10,171 @@ modelURL: /assets/models/wist/
 ---
 
 
-{% include text-big.html
-   primary="Capture & relive memories spatially"
-   secondary="just by taking a video"
+{% include p-section.html
+   header="Overview"
+   subheader="What Wist is"
 %}
-
-
-
-
-{% include cards.html
-   data= site.data.wist.flow
-   col="col-12 col-lg-4"
-   colsub="col-12 col-md-6 col-lg-12"
-   fullWidth=true
-%}
-
-<!-- 
-{% include card-big.html
-   fullWidth=true
-   emoji="🤳"
-   title="Take a video"
-   subtitle="Capture immersive moments easily in Wist, just by taking or importing a video."
-   url="capture2-low.mp4"
-   aspect="1by1"
-   skip=true
-%} -->
-
-
 
 {% include text-big.html
-   secondary="Stop watching. Start reliving."
-
+   secondary="Wist turned 2D video into relivable, immersive memories"
+   bodyList="
+3D video reprojected into space;
+Across iOS, Quest, and Vision Pro;
+Synced across devices;
+And no harder than regular video
+"
 %}
-
-
 
 {% include media-video.html
-   url="temp/RELIVE-sm.mp4"
-   caption="**Press play ⤴**"
-   aspect="9by16"
-   loop=false
-   autoplay=false
-   controls=true
+   url="temp/clips/holding-kiddo-sm.mp4"
+   caption=""
+   aspect="16by9"
+   loop=true
+   autoplay=true
+   controls=false
    style="xl"
-   maxHeight="70vh"
 %}
+
+{% include text-big.html
+   tertiary="I made Wist \"just work\"."
+   bodyList="
+From initial prototyping & discovery;
+To founding, raising, & building the team;
+To leading + crafting design, eng, & product
+"
+%}
+
+
+{% include text-big.html
+   secondary="Capture as easy as video"
+   body="Open Wist on iOS then"
+   spacing="mt-5 pt-5"
+%}
+
+{% include cards.html
+   data= site.data.wist.cardsec.capture
+   col="col-12 col-md-10 col-lg-12 col-xl-10 col-xxl-9 mx-auto"
+   colsub="col-12 col-lg-5 col-xxl-4"
+   colsubimg="col"
+   fullWidth=true
+   imgBottom=true
+   aspect="1by1"
+%}
+
+{% include text-big.html
+   body="Users should be able to stay in the moment, not learn a new capture technique. The app (and backend) should do the heavy lifting."
+%}
+
+{% include text-big.html
+   secondary="True immersive playback"
+   body="3D movies → watching. <br>Wist → reliving."
+   spacing="mt-5 pt-5"
+%}
+
+{% include cards.html
+   data= site.data.wist.cardsec.playback
+   col="col-12 col-md-10 col-lg-12 col-xl-11 col-xxl-10 mx-auto"
+   colsub="col-12 col-lg-4"
+   colsubimg="col"
+   fullWidth=true
+   imgBottom=true
+   aspect="14by9"
+%}
+
+{% include text-big.html
+   body="Synced captures make a seamless experience across devices. It just works."
+%}
+
+{% include text-big.html
+   secondary="Enhance forever"
+   body="Continual improvement with reconstruction advancements"
+   spacing="mt-5 pt-5"
+%}
+
+{% include cards.html
+   data= site.data.wist.cardsec.enhance
+   col="col-12 col-md-6 col-lg-4 mx-auto"
+   fullWidth=true
+   imgBottom=true
+%}
+
+{% include text-big.html
+   body="Might seem weird that a designer is deep in computer vision and machine learning... That is what makes me unique. <span class='color-primary'>I solve problems</span>, using my wide background to pursue the highest impact work."
+%}
+
+
+{% include text-big.html
+   secondary="The whole flow"
+   bodyList="Capture on iOS;Relive on any platform"
+   spacing="mt-5 pt-5"
+%}
+
+
+{% include media-img-xl.html
+   style="lg"
+   url="temp/ux-flow.jpg"
+   extraImgClasses="img-xl-contained"
+%}
+{% include text-big.html
+   body="Initial processing runs on device during capture. Server-side processing additionally enhances the capture with a constellation of techniques. But, a user doesn't need to think about it."
+%}
+
+{% include text-big.html
+   secondary="Operating across design & engineering"
+   tertiary="I crafted every detail"
+   bodyList="
+Vision;
+Product framing;
+Spatial interaction design;
+Visual design;
+Prototyping;
+Volumetric reconstruction pipeline;
+Usability;
+Performance;
+Metrics;
+Real-time VFX;
+Encoding;
+"
+   spacing="mt-5 pt-5"
+%}
+
+
+
+
+{% include text-big.html
+   tertiary="1,000 details made sci-fi real"
+   body="Largely built from scratch"
+%}
+
+{% include cards-horizontal.html
+   data= site.data.wist.cardsec.sweat2
+   col="col-12 col-xl-10 col-xxl-6 mx-auto"
+   colsub="col-12 col-md-6"
+   fullWidth=true
+   imgBottom=true
+   useProblemSolutionHeaderFormat=true
+
+%}
+
+
+{% include text-big.html
+   tertiary="All to make the experience just work"
+   body="Especially for parents"
+   spacing="my-5 py-5"
+%}
+
+
+{% include text-big.html
+   body=""
+   spacing="my-5 py-5"
+%}
+
+{% include text-big.html
+   body="And, if you like writing ⤵"
+   spacing="my-5 py-5"
+%}
+
+
 
 {% include p-section.html
    header="Why immersive memories?"
@@ -214,7 +334,7 @@ Users could also import 2D video for a \"spatial upconversion\".
 
 {% include media-img.html
    url="capture2-low.mp4"
-   caption="**Capturing** feels like video. We use a depth effect at camera init to hint at the difference between Wist and other camera apps. Dismissable. Hints at depth capture. Surfaces most important camera performance notices (e.g. phone is hot)."
+   caption="**Capturing** feels like video. We use a depth effect at camera init to hint at the difference between Wist and other camera apps. Dismissible. Hints at depth capture. Surfaces most important camera performance notices (e.g. phone is hot)."
    video=true
    aspect="1by1"
    url2="bento-sm/import.jpg"
@@ -255,9 +375,9 @@ It was tricky to balance \"this is familiar\" and \"this is giving me way more\"
 
 
 {% include media-video.html
-   url="temp/wist-v0.8.7-maintain-up.mp4"
+   url="temp/clips/maintain-up-square-sm.mp4"
    caption="**Always up**: with a known world orientation frame, a shaky camera gets correctly oriented each frame."
-   aspect="16by9"
+   aspect="1by1"
    loop=true
    controls=false
    autoplay=true
@@ -332,7 +452,7 @@ There is an interplay between what we can build, what is performant, and what us
 
 **Playback-focused UI** prioritizes reliving moments over navigation and viewer options.
 
-**Sci-fi insipired, but not distracting visual styling.** Critical that we play the memory vividly, lean into user notions of \"memory viewers\" from sci-fi media (including the artifacts), but we cannot let the styling get in the way of the moment.
+**Sci-fi inspired, but not distracting visual styling.** Critical that we play the memory vividly, lean into user notions of \"memory viewers\" from sci-fi media (including the artifacts), but we cannot let the styling get in the way of the moment.
 
 **Space specific considerations** for how the reprojected media intersects a user's space and their varied intentions while using the app:
    - Getting closer to the capture position fades in the culled edges

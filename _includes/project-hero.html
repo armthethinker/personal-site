@@ -41,7 +41,7 @@
 
 </div>
 {% else %}
-<div class='project-hero project-{{include.short}}'>
+<div class='project-hero project-{{include.short}} position-relative'>
     {% include project-hero-mediawall.html %}
     <div class="container">
         <div class='row justify-content-center'>
@@ -51,9 +51,8 @@
                     <h2 class="mb-0">{{include.title}}</h2>
                     <h3 class="mb-1 h2">{{include.subtitle}}</h3>
                     <p class="fw-medium mb-3 lead">{{include.dateYears}} • {{include.role}}</p>
-                    <!-- <p>{{include.description}}</p> -->
                 </div>
-                <a class='btn btn-primary btn-view-project shade-{{include.short | downcase}}' href='/projects/{{include.url}}'>Learn More →</a>
+                <a class='btn btn-primary btn-view-project shade-{{include.short | downcase}} stretched-link' href='/projects/{{include.url}}'>Learn More →</a>
             </div>
         </div>
     </div>

@@ -1,0 +1,132 @@
+capture:
+- header: Capture a video
+  caption: Behind the scenes, Wist captures per-frame depth and camera pose data to reconstruct the 3D memory.
+  url: /assets/imgopt/wist/capture2-low.mp4
+  type: video
+- header: Or import a video
+  caption: The source video is uploaded and processed to generate the 3D data.
+  url: /assets/imgopt/wist/temp/features/timer.jpg
+  type: image
+
+playback:
+- header: Emotionally gripping in headset
+  caption: Relive memories in your space as though you are there again. <br><small class="text-secondary d-block mt-2">Quest 2, 3, Pro<br> Vision Pro</small>
+  url: /assets/imgopt/wist/temp/throwing-low.mp4
+  type: video
+- header: Depth-enhanced on mobile
+  caption: 2D paradigms get extended with our our additional data, enabling spatial scrubbing, jitter reduction, world up alignment. <br><small class="text-secondary d-block mt-2">iOS</small>
+  url: /assets/imgopt/wist/temp/wist-spatial-scrubbing-sm.mp4
+  type: video
+
+enhance:
+- header: Source data is flawed or missing
+  caption: For example, LiDAR is high quality at low frequencies and near-field, but has low accuracy for high frequency spatial data and far-field.
+  url: /assets/imgopt/wist/decks/enhance.jpg
+  type: image
+- header: Enhance with a constellation of models
+  caption: The backend pipeline infers additional data used to resolve and refine the source memory. Users don't need the details, just that it works for them.
+  url: /assets/imgopt/wist/temp/importScanLayers.gif
+  type: image
+- header: Build around unique constraints
+  caption: Captures are taken in the wild, may not have all data (e.g. depth, pose). Each ML model and CV technique has limitations. I built a pipeline that blended approaches to yield high quality reconstructions.
+  url: /assets/imgopt/wist/temp/rerun/rerun-ba-solve-trimmed-sm.mp4
+  type: video
+
+# sweat:
+# - header: Auto-stabilize jittery memories
+#   url: /assets/imgopt/wist/temp/ios-stabilization.mp4
+#   type: video
+# - header: Memory-vibes VFX that honors the capture
+#   url: /assets/imgopt/wist/temp/vivaldi/birth.jpg
+#   type: image
+# - header: World-aligned playback on headsets and mobile
+#   url: /assets/imgopt/wist/temp/wist-v0.8.7-maintain-up.mp4
+#   type: video
+# - header: Auto export
+#   url: /assets/imgopt/wist/temp/features/auto-export.jpg
+#   type: image
+# - header: Beautiful VR shadows on volumetric buttons (Quest)
+#   url: /assets/imgopt/wist/temp/feature-walkthrough-photos/quest/icon-closeup.jpg
+#   type: image
+# - header: Person highlighting
+#   url: /assets/imgopt/wist/temp/feature-walkthrough-photos/exports/featuresHighlights/person-highlighting-single.jpg
+#   type: image
+# - header: Featured & favorite memories
+#   url: /assets/imgopt/wist/temp/features/your-memories-closeup3.jpg
+#   type: image
+# - header: Fast time-to-magic
+#   url: /assets/imgopt/wist/temp/onboarding/onboarding-try.jpg
+#   type: image
+# - header: Beautiful, soft player
+#   url: /assets/imgopt/wist/temp/features/scrubber.jpg
+#   type: image
+# - header: Easily align memories
+#   url: /assets/imgopt/wist/temp/visionOS-grabbing.mp4
+#   type: video
+# - header: Focused, collapsible menus (Vision Pro)
+#   url: /assets/imgopt/wist/temp/feature-walkthrough-photos/avp/browse-collapsed.jpg
+#   type: image
+
+sweat2:
+- header: Captured hand jitter is distracting
+  caption: Auto-stabilize memories by separating the capture camera from the constrained render camera in the reprojected scene
+  url: /assets/imgopt/wist/temp/ios-stabilization.mp4
+  type: video
+- header: Users expect cinematic sci-fi VFX before they use the app
+  caption: "VFX with \"memory vibes\" honors the capture without degrading the central content"
+  url: /assets/imgopt/wist/temp/clips/just-born-sm.mp4
+  type: video
+- header: Captures may have rotation
+  caption: Wist counter-rolls the capture to maintain world up alignment, on headsets and mobile
+  url: /assets/imgopt/wist/temp/clips/maintain-up-square-sm.mp4
+  type: video
+- header: Users want their video outside of Wist
+  caption: Auto export a 2D copy to their camera roll
+  url: /assets/imgopt/wist/temp/features/auto-export.jpg
+  type: image
+- header: Soft VR shadows are computationally expensive
+  caption: Pre-render soft blurred icons for beautiful fake shadows on volumetric buttons (Quest)
+  url: /assets/imgopt/wist/temp/feature-walkthrough-photos/quest/icon-closeup.jpg
+  type: image
+- header: Scene backgrounds can distract from people
+  caption: Toggle person highlighting to use our segmentation mask
+  url: /assets/imgopt/wist/temp/clips/person-highlighting-sm.mp4
+  type: video
+- header: Users want to know what Wist can do. Users want a way to highlight their favorite captures.
+  caption: Featured memories show example, high-quality captures. Favoriting is a lightweight feature, allowing one level of grouping.
+  url: /assets/imgopt/wist/temp/features/your-memories-closeup3.jpg
+  type: image
+- header: New users are wary of camera permissions
+  caption: Pack the viewer into onboarding flow to decrease time-to-magic and build trust, increasing onboarding conversion by 15%
+  url: /assets/imgopt/wist/temp/onboarding/onboarding-try.jpg
+  type: image
+- header: If the app is perceived as complex, users will churn
+  caption: Continually reinforce simplicity and use subtle effects to create a beautiful player UI
+  url: /assets/imgopt/wist/temp/features/scrubber.jpg
+  type: image
+- header: Spatial content blocks real world alignment reference
+  caption: Capture pauses, fades, and clips bounds
+  # url: /assets/imgopt/wist/temp/visionOS-grabbing.mp4
+  url: /assets/imgopt/wist/temp/clips/grabbing-align-sm.mp4
+  type: video
+- header: Captures with high movement can run away
+  caption: A toggle realigns the capture to a stable portal
+  url: /assets/imgopt/wist/temp/clips/portal2-sm.mp4
+  type: video
+- header: Browsing captures can be cumbersome
+  caption: Expandable menu unifies playback and browsing, contextually animating and grabbable for comfort
+  url: /assets/imgopt/wist/temp/clips/quest-menu-grabbable-sm.mp4
+  type: video
+- header: Platforms have different UI conventions
+  caption: Experiment with layout, interaction, and visuals across platforms during beta
+  url: /assets/imgopt/wist/temp/feature-walkthrough-photos/avp/browse-collapsed.jpg
+  type: image
+
+# - header: Import
+#   caption: On device for an initial version. Higher quality processes on the cloud.
+#   url: /assets/imgopt/wist/temp/importScanLayers.gif
+#   type: image
+# - header: Step inside
+#   caption: Relive memories on iOS, Quest, or Vision Pro.
+#   url: /assets/imgopt/wist/walking2-low.mp4
+#   type: video

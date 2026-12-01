@@ -27,9 +27,10 @@ async function processImages() {
         await fs.mkdir(targetDirPath, { recursive: true })
         
         const ext = parsedPath.ext.toLowerCase()
-        const isImage = ['.png', '.jpg', '.jpeg', '.webp'].includes(ext)
+        const isImage = ['.png', '.jpg', '.jpeg', '.webp', '.heic'].includes(ext)
         
         if (isImage) {
+            // continue
             // --- Process Images ---
             const image = sharp(file)
             const metadata = await image.metadata()
